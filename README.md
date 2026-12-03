@@ -2,9 +2,11 @@
 
 A dependency-free, mobile-first workout tracker. No accounts, backend, packages or build process.
 
-## Use
+## Open the app
 
-Enable GitHub Pages under Settings → Pages → Deploy from a branch → main → /(root) → Save.
+**[Daily Fitness](https://samdporter.github.io/daily-fitness/)**
+
+Hosted exclusively on GitHub Pages. To enable hosting, open [repository Pages settings](https://github.com/samdporter/daily-fitness/settings/pages), select Deploy from a branch → main → /(root) → Save. No local server or installation is required.
 
 On the published site, choose your profile. The app opens today's session using your device's local calendar. Tick off exercises, optionally record the lowest reps achieved across sets and added weight (kg), and record difficulty and pain. Timed exercises use minutes or seconds instead of reps. Record next-morning symptoms on the original session date.
 
@@ -29,9 +31,7 @@ An exercise tuple contains name, set count, starting target, rep ceiling, units,
 
 All workout records are kept in the current browser's localStorage. There is no login, server-side logging or cross-device synchronisation. Export JSON backups from the app. Import/restore is not implemented yet. The service worker caches the app for offline use after first successful loading over HTTPS. Browser storage may be cleared by the browser or user.
 
-## Development
-
-Serve locally with `python -m http.server 8000`, then open http://localhost:8000. No installation needed.
+## Source files
 
 - `programmes.js`: fixed profiles, exercises and weekly schedules
 - `core.js`: pure date, schedule and progression functions
@@ -39,6 +39,5 @@ Serve locally with `python -m http.server 8000`, then open http://localhost:8000
 - `index.html`: layout and styling
 - `sw.js`, `manifest.webmanifest`: offline/installation support
 
-Run `node tests.cjs` to check the core logic.
 
 This is a general training aid, not a clinically validated rehabilitation programme. Consult a physiotherapist for persistent pain.
