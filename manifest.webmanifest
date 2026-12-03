@@ -1,0 +1,17 @@
+{
+  "name": "Daily Fitness",
+  "short_name": "Fitness",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#182721",
+  "theme_color": "#182721",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
