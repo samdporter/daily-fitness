@@ -1,4 +1,6 @@
-// Fixed programmes. Add a profile with its own weeks (Monday–Sunday), anchor Monday and recovery session ID.\n// Exercise tuple: name, sets, initial target, upper target, units, progression allowed, instructions.\nwindow.FITNESS = {
+// Fixed programmes. Add a profile with its own weeks (Monday–Sunday), anchor Monday and recovery session ID.
+// Exercise tuple: name, sets, initial target, upper target, units, progression allowed, instructions.
+window.FITNESS = {
   "exercises": {
     "warm": [
       "Warm-up",
