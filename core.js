@@ -15,7 +15,7 @@
   function latest(history,key,id){
     for(const date of Object.keys(history).filter(d=>d<key).sort().reverse()){
       const entry=history[date].entries?.[id];
-      if(entry?.done || entry?.pain==="stop" || entry?.pain==="worse")return entry;
+      if(entry?.done || entry?.pain==="stop" || entry?.pain==="worse")return history[date].nextDayPain==="worse"?{...entry,pain:"worse"}:entry;
     }
     return null;
   }
@@ -27,8 +27,8 @@
     if(previous.pain==="stop"||previous.pain==="worse"){
       return {...result,sets:Math.max(1,t.sets-1),reps:Math.max(1,Math.floor(t.reps*.75)),weight:Math.max(0,t.weight*.5),note:"Pain reported: skip if symptoms persist; reduced target only if comfortable."};
     }
-    if(!ex[5])return {...base,note:"Fixed conservative target; no automatic progression."};
     if(previous.pain!=="none")return {...result,note:"No increase while discomfort or pain is unassessed."};
+    if(!ex[5])return {...base,note:"Fixed conservative target; no automatic progression."};
     const actual=Number(previous.reps);
     const hasReps=previous.reps!==""&&previous.reps!=null&&Number.isFinite(actual)&&actual>=0;
     const w=Number(previous.weight);
